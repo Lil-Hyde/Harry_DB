@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/</item>
+        <item>@font/almendra_sc</item>
+        <item>@font/antic_slab</item>
+        <item>@font/blaka</item>
+        <item>@font/cherry_swash</item>
+        <item>@font/damion</item>
+        <item>@font/jim_nightshade</item>
+    </array>
+</resources>
